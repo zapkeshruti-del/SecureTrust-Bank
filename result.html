@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecureTrust Bank | Prediction Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="main-container">
+
+    <header class="header">
+        <div class="logo">SecureTrust <span>Bank</span></div>
+        <p>Smart Banking. Secure Future.</p>
+    </header>
+
+    <div class="result-card">
+
+        <div class="result-icon">✓</div>
+
+        <h1>Loan Prediction Result</h1>
+
+        <h2 class="approved">
+            {{ prediction }}
+        </h2>
+
+        <p class="result-message">
+            Thank you for using SecureTrust Bank Loan Prediction System.
+        </p>
+
+        <a href="/" class="apply-btn">Apply Again →</a>
+
+    </div>
+
+    <footer>
+        © 2026 SecureTrust Bank | Loan Prediction System
+    </footer>
+
+</div>
+
+</body>
+</html>
